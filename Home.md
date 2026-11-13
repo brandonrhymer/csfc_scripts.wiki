@@ -12,13 +12,21 @@ Focused tools for routine Windows, RHEL, and Configuration Manager administratio
 - [Text sanitizer](https://github.com/brandonrhymer/csfc_scripts/blob/main/obfuscation/README.md)
 - [Validation coverage and limits](https://github.com/brandonrhymer/csfc_scripts/blob/main/docs/validation.md)
 
+## Products and releases
+
+Each operational script has its own versioned product download. Pull requests and main run Linux, Windows, KRBTGT and packaging checks, then upload candidate artifacts. Product releases are prepared independently; bundle drafts are scheduled quarterly and can also be prepared manually with selected products. Draft preparation validates the exact revision, checks transferred assets and records provenance. Maintainers review drafts before publication.
+
+- [Releases and downloads guide](https://github.com/brandonrhymer/csfc_scripts/blob/main/docs/releases.md)
+- [GitHub Actions](https://github.com/brandonrhymer/csfc_scripts/actions)
+- [Release drafts and published downloads](https://github.com/brandonrhymer/csfc_scripts/releases)
+
 ## Delivery and priorities
 
 Follow the [delivery Project](https://github.com/users/brandonrhymer/projects/3), [Issues](https://github.com/brandonrhymer/csfc_scripts/issues), and [Milestones](https://github.com/brandonrhymer/csfc_scripts/milestones).
 
 1. [Stabilization and delivery foundations](https://github.com/brandonrhymer/csfc_scripts/milestone/1): KRBTGT failure triage, ClamAV timeout correction, existing-tool maintenance, and reviewed GitHub workflows.
 2. [MECM client remediation batch 1](https://github.com/brandonrhymer/csfc_scripts/milestone/2): eleven prioritized scripts, beginning with selective client-cache cleanup and overdue client-health evaluation. Develop locally, validate against documented criteria and an approved MECM pilot, then obtain publication approval.
-3. [Later site maintenance](https://github.com/brandonrhymer/csfc_scripts/milestone/3): distribution-point cleanup and WSUS/SUP gaps after reviewing native capabilities.
+3. [Integration lab and deferred maintenance](https://github.com/brandonrhymer/csfc_scripts/milestone/3): isolated RHEL/AD/MECM environment [#29](https://github.com/brandonrhymer/csfc_scripts/issues/29), historical KRBTGT evidence reconciliation [#33](https://github.com/brandonrhymer/csfc_scripts/issues/33), and later distribution-point cleanup and WSUS/SUP gaps after reviewing native capabilities.
 
 ## Evidence and contribution
 
