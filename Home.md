@@ -12,6 +12,7 @@ Focused tools for routine Windows, RHEL, and Configuration Manager administratio
 - [Attended KRBTGT rotation](https://github.com/brandonrhymer/csfc_scripts/blob/main/windows/reset-krbtgt/README.md)
 - [Text sanitizer](https://github.com/brandonrhymer/csfc_scripts/blob/main/obfuscation/README.md)
 - [Validation coverage and limits](https://github.com/brandonrhymer/csfc_scripts/blob/main/docs/validation.md)
+- [Maintenance readiness and validation decisions](https://github.com/brandonrhymer/csfc_scripts/blob/main/docs/maintenance/README.md)
 
 ## Products and releases
 
@@ -27,7 +28,7 @@ Follow the [delivery Project](https://github.com/users/brandonrhymer/projects/3)
 
 1. [Stabilization and delivery foundations](https://github.com/brandonrhymer/csfc_scripts/milestone/1): KRBTGT failure triage, ClamAV timeout correction, existing-tool maintenance, and reviewed GitHub workflows.
 2. [MECM client remediation batch 1](https://github.com/brandonrhymer/csfc_scripts/milestone/2): eleven development candidates with separate product versions, runbooks and hosted synthetic tests. Application-specific products use validated local policies with inactive synthetic examples. The milestone remains open for approved MECM pilots and real application policy approval; no MECM environment is available yet. Source integration and CI do not authorize operational rollout.
-3. [Integration lab and deferred maintenance](https://github.com/brandonrhymer/csfc_scripts/milestone/3): isolated RHEL/AD/MECM environment [#29](https://github.com/brandonrhymer/csfc_scripts/issues/29), historical KRBTGT evidence reconciliation [#33](https://github.com/brandonrhymer/csfc_scripts/issues/33), and later distribution-point cleanup and WSUS/SUP gaps after reviewing native capabilities.
+3. [Integration lab and deferred maintenance](https://github.com/brandonrhymer/csfc_scripts/milestone/3): native DP/SUP capability reviews and decision worksheets, an unprovisioned RHEL/AD/MECM lab blueprint, and KRBTGT evidence guidance with isolated receipt-policy regressions. Actual site inventory, historical failure attribution, lab ownership/media/resources and real pilots remain outstanding. No custom cleanup wrapper or incident-specific KRBTGT runtime fix is selected without supporting evidence.
 
 ## Evidence and contribution
 
